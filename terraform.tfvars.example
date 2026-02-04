@@ -1,0 +1,9 @@
+# Example terraform.tfvars for existing infrastructure
+# Copy this file to terraform.tfvars and update with your values
+
+aws_region            = "us-east-1"
+vpc_id                = "vpc-xxxxxxxxx"  # Your existing VPC ID
+oracle_server_ip      = "10.0.1.100"    # Your existing Oracle server IP
+oracle_database_name  = "XEPDB1"        # Oracle database/service name
+oracle_password       = "OraclePass123" # Oracle password (no special characters)
+dms_instance_class    = "dms.c5.large"
